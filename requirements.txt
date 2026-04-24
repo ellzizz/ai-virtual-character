@@ -1,0 +1,54 @@
+# ================================================================
+# Elvira AI Project — Requirements
+# ================================================================
+#
+# INSTALL SEMUA:
+#   python -m pip install -r requirements.txt
+#
+# INSTALL MINIMAL (elvira_visual.py + elvira_vtube.py):
+#   python -m pip install openai python-dotenv colorama Pillow edge-tts websockets
+# ================================================================
+
+# ----------------------------------------------------------------
+# WAJIB — semua file butuh ini
+# ----------------------------------------------------------------
+openai>=1.0.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+
+# ----------------------------------------------------------------
+# UI VISUAL — elvira_visual.py
+# ----------------------------------------------------------------
+# Pillow: load + crop + grayscale gambar ai.jpg
+Pillow>=10.0.0
+
+# ----------------------------------------------------------------
+# TEXT-TO-SPEECH
+# ----------------------------------------------------------------
+# edge-tts: suara Indonesia natural (RECOMMENDED, butuh internet)
+# Suara: id-ID-GadisNeural (perempuan), id-ID-ArdiNeural (laki-laki)
+edge-tts>=6.1.9
+
+# pyttsx3: offline fallback, pakai suara sistem Windows
+pyttsx3>=2.90
+
+# ----------------------------------------------------------------
+# VTUBE STUDIO — elvira_vtube.py
+# ----------------------------------------------------------------
+websockets>=12.0
+
+# ----------------------------------------------------------------
+# PLATFORM STREAMING — stream_nova/ (opsional)
+# Install hanya platform yang dipakai
+# ----------------------------------------------------------------
+pytchat>=0.5.5       # YouTube Live
+TikTokLive>=6.0.0    # TikTok Live
+twitchio>=2.8.0      # Twitch
+
+# ----------------------------------------------------------------
+# SPEECH-TO-TEXT — ai_virtual_character/ (opsional)
+# ----------------------------------------------------------------
+SpeechRecognition>=3.10.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0

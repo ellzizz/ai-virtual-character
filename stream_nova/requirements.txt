@@ -1,0 +1,48 @@
+# ============================================================
+# Nova Stream AI — Requirements
+# ============================================================
+# Install semua sekaligus:
+#   python -m pip install -r stream_nova/requirements.txt
+#
+# Atau jalankan installer otomatis:
+#   python stream_nova/install_platforms.py
+# ============================================================
+
+
+# ── WAJIB (core) ─────────────────────────────────────────────
+openai>=1.0.0               # OpenRouter / OpenAI API client
+python-dotenv>=1.0.0        # Load .env file
+colorama>=0.4.6             # Warna terminal (Windows support)
+
+
+# ── TEXT-TO-SPEECH ───────────────────────────────────────────
+# Pilih salah satu atau keduanya (pyttsx3 diutamakan)
+
+pyttsx3>=2.90               # TTS offline — pakai suara sistem Windows/macOS/Linux
+                            # Windows: suara Microsoft David / Zira (sudah built-in)
+                            # Tidak butuh internet
+
+edge-tts>=6.1.9             # TTS online — Microsoft Edge Neural TTS
+                            # Suara: id-ID-GadisNeural (perempuan Indonesia)
+                            # Kualitas lebih natural, butuh internet
+
+
+# ── PLATFORM STREAMING ───────────────────────────────────────
+# Install hanya platform yang kamu pakai
+
+pytchat>=0.5.5              # YouTube Live chat reader
+                            # Cara pakai: masukkan Video ID saat setup
+
+TikTokLive>=6.0.0           # TikTok Live chat reader
+                            # Cara pakai: masukkan username TikTok
+
+twitchio>=2.8.0             # Twitch chat reader (IRC bot)
+                            # Cara pakai: butuh OAuth token dari twitchapps.com/tmi/
+
+
+# ── OPSIONAL ─────────────────────────────────────────────────
+# SpeechRecognition>=3.10.0  # Input suara via mikrofon (untuk ai_virtual_character)
+# pyaudio>=0.2.14            # Mikrofon driver (butuh Visual C++ Build Tools di Windows)
+# sounddevice>=0.4.6         # Alternatif pyaudio yang lebih mudah diinstall
+# soundfile>=0.12.1          # Baca/tulis file audio
+# numpy>=1.24.0              # Diperlukan sounddevice
